@@ -1,2 +1,8 @@
-# indo-sol-explorer
-Tools cek untuk saldo Solana - proof of work untuk grant 
+# Indo-SOL Explorer - Proof of Work
+
+Tool untuk cek saldo dompet Solana dalam Bahasa Indonesia.
+
+## Cara Menjalankan
+```bash
+npm install
+npm start
